@@ -1,0 +1,1 @@
+import React from 'react';import dashboardImg from '../assets/dashboard-mockup.png';function Dashboard() {return (<div><h2>Dashboard</h2><img src={dashboardImg} alt="Dashboard Mockup" style={{ maxWidth: '600px', border: '1px solid #ccc' }} /><p>This is the main dashboard. Here you'll see an overview of your finances, charts, and budgets.</p></div>);}export default Dashboard;

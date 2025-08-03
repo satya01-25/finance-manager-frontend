@@ -1,0 +1,1 @@
+import React from 'react';function Budgets() {return (<div><h2>Budgets</h2><p>Manage your budgets here.</p></div>);}export default Budgets;

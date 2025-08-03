@@ -1,0 +1,1 @@
+import React from 'react';function BankAccounts() {return (<div><h2>Bank Accounts</h2><p>View and manage your linked bank accounts here.</p></div>);}export default BankAccounts;

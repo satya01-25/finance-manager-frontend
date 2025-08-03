@@ -1,0 +1,1 @@
+import React from 'react';import transactionsImg from '../assets/transactions-mockup.png';function Transactions() {return (<div><h2>Transactions</h2><img src={transactionsImg} alt="Transactions Mockup" style={{ maxWidth: '600px', border: '1px solid #ccc' }} /><p>Here you can view, add, and manage your income and expense transactions.</p></div>);}export default Transactions;
